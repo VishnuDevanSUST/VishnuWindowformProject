@@ -1,0 +1,7 @@
+C:\SM_First Task\demo\demo\obj\x86\Debug\Inventory.UI.exe
+C:\SM_First Task\demo\demo\obj\x86\Debug\Inventory.UI.pdb
+C:\SM_First Task\demo\demo\bin\Debug\Inventory.UI.exe
+C:\SM_First Task\demo\demo\bin\Debug\Inventory.UI.pdb
+C:\SM_First Task\demo\demo\obj\x86\Debug\WindowsFormsApplication1.Form1.resources
+C:\SM_First Task\demo\demo\obj\x86\Debug\WindowsFormsApplication1.Properties.Resources.resources
+C:\SM_First Task\demo\demo\obj\x86\Debug\demo.csproj.GenerateResource.Cache

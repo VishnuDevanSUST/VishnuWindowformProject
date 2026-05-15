@@ -1,0 +1,15 @@
+C:\Users\309917\AppData\Local\Temporary Projects\WindowsFormsApplication1\obj\x86\Release\WindowsFormsApplication1.Form1.resources
+C:\Users\309917\AppData\Local\Temporary Projects\WindowsFormsApplication1\obj\x86\Release\WindowsFormsApplication1.Properties.Resources.resources
+C:\Users\309917\AppData\Local\Temporary Projects\WindowsFormsApplication1\obj\x86\Release\Inventory.UI.csproj.GenerateResource.Cache
+C:\Users\309917\AppData\Local\Temporary Projects\WindowsFormsApplication1\bin\Release\WindowsFormsApplication1.exe
+C:\Users\309917\AppData\Local\Temporary Projects\WindowsFormsApplication1\bin\Release\WindowsFormsApplication1.pdb
+C:\Users\309917\AppData\Local\Temporary Projects\WindowsFormsApplication1\obj\x86\Release\WindowsFormsApplication1.exe
+C:\Users\309917\AppData\Local\Temporary Projects\WindowsFormsApplication1\obj\x86\Release\WindowsFormsApplication1.pdb
+C:\SM_First Task\Inventory.UI\Inventory.UI\bin\Release\Inventory.UI.pdb
+C:\SM_First Task\Inventory.UI\Inventory.UI\obj\x86\Release\Inventory.UI.csprojResolveAssemblyReference.cache
+C:\SM_First Task\Inventory.UI\Inventory.UI\obj\x86\Release\WindowsFormsApplication1.Form1.resources
+C:\SM_First Task\Inventory.UI\Inventory.UI\obj\x86\Release\WindowsFormsApplication1.Properties.Resources.resources
+C:\SM_First Task\Inventory.UI\Inventory.UI\obj\x86\Release\Inventory.UI.csproj.GenerateResource.Cache
+C:\SM_First Task\Inventory.UI\Inventory.UI\obj\x86\Release\Inventory.UI.pdb
+C:\SM_First Task\Inventory.UI\Inventory.UI\bin\Release\Inventory.UI.exe
+C:\SM_First Task\Inventory.UI\Inventory.UI\obj\x86\Release\Inventory.UI.exe

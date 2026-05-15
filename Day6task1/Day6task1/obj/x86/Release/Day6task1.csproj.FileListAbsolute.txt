@@ -1,0 +1,8 @@
+C:\SM_First Task\Day6task1\Day6task1\bin\Release\Inventory.UI.exe
+C:\SM_First Task\Day6task1\Day6task1\bin\Release\Inventory.UI.pdb
+C:\SM_First Task\Day6task1\Day6task1\obj\x86\Release\WindowsFormsApplication1.Form1.resources
+C:\SM_First Task\Day6task1\Day6task1\obj\x86\Release\WindowsFormsApplication1.Properties.Resources.resources
+C:\SM_First Task\Day6task1\Day6task1\obj\x86\Release\Day6task1.csproj.GenerateResource.Cache
+C:\SM_First Task\Day6task1\Day6task1\obj\x86\Release\Inventory.UI.exe
+C:\SM_First Task\Day6task1\Day6task1\obj\x86\Release\Inventory.UI.pdb
+C:\SM_First Task\Day6task1\Day6task1\obj\x86\Release\Day6task1.csprojResolveAssemblyReference.cache
